@@ -30,3 +30,4 @@ This is a starter prototype for the Lenovo XT1902-3 (Android 8+, API 26+).
 - The app requests microphone permission only when you tap the microphone.
 - Speech recognition may send audio to the configured recognition provider. Review the speech service's privacy settings.
 - Do not put passwords or API keys into source code or a public repository.
+- 
